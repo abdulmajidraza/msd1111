@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books List</title>
+</head>
+<body>
+  
+  <h1>All Books</h1>
+    <% for(b of books){ %>
+      <div>
+      <h2><%=b.id%></h2>
+      <h3><%=b.title%></h3>
+      <h3><%=b.author%></h3>
+      <h3><%=b.available%></h3>
+       <a href="/books/<%= b.id %>">See Book</a>
+      </div>
+    <% } %>
+    
+    <button><a href="http://localhost:3000/books/new">create </button>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <a href="http://localhost:8080/posts/<%= b.id %>">see books></a>  -->
